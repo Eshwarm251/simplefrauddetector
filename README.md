@@ -14,7 +14,7 @@ The code works as follows:
 1. Sample transactions 
 There is a sample of transactions in the list merchant_list. This transaction history is AI-generated and provides a mix of transactions with various levels of risk, from regular grocery shopping in the day to a large transaction on luxury watches at night.
 
-The function generate_user simulates a random user using 10 transactions from merchant_list. 10 transactions are chosen to provide adequate opportunity to show the risk evaluation system for different types of transactions.
+2. The function generate_user simulates a random user using 10 transactions from merchant_list. 10 transactions are chosen to provide adequate opportunity to show the risk evaluation system for different types of transactions.
 
 3. Risk factors
 The programme then prints the user profile to show the randomly drawn transactions. The transactions are classified as riskier based on 3 factors:
