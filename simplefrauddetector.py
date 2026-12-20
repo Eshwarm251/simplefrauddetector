@@ -1,4 +1,4 @@
-""" Simple programme that shows in a very simplified way how banking fraud detection works"""
+""" Simple programme that shows in a very simplified way how banking fraud detection woRks"""
 import random
 # Variety of possible transactions that will be randomly selected to generate a sample user profile.
 merchant_list = [                                                                                                  
