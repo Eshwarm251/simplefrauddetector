@@ -3,9 +3,9 @@ Made by Eshwar Mitran Shankar
 
 Introduction
 
-Banks often have fraud detection systems, where they evaluate transactions based on a variety of risk factors for fraud. I have put together a simple project that demonstrates simplistically how banks take action on transactions based on the level of risk each transaction has.
+Banks often have fraud detection systems, where they evaluate transactions based on a variety of risk factors for fraud. I have put together a simple project that demonstrates how banks take action on transactions based on the level of risk each transaction has.
 
-Admittedly, this programme uses basic Python, as this is currently my level of Python knowledge. Rather than replicating a legitimate fraud detector—which involves advanced programming and even machine learning—this programme serves to demonstrate knowledge of some basic concepts of fraud detection (e.g., risk factors, balancing convenience and security) and beginner competency in Python.
+This programme uses basic Python. While a legitimate fraud detector involves advanced programming and even machine learning, this programme serves to demonstrate knowledge of some basic concepts of fraud detection (e.g., risk factors, balancing convenience and security) and beginner competency in Python.
 
 How It Works
 
